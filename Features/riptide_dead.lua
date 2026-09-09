@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "riptide_heap",
 			collisionvolumeoffsets = "0  0",
-			collisionvolumescales = "20 18 40",
-			collisionvolumetype = "box",
+			collisionvolumescales = "32 28 58",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 19,
 },
 riptide_heap = {
             description = "very dead riptide :(",

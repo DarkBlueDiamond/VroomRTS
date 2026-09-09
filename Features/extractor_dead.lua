@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "extractor_heap",
 			collisionVolumeOffsets    =  "0 -35 0",
-			collisionVolumeScales     =  "31 98 30",
+			collisionVolumeScales     =  "32 98 30.5",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 extractor_heap = {
             description = "very dead extractor :(",

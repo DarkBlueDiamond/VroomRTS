@@ -12,10 +12,11 @@ return lowerkeys({
             hitdensity = 100,
             world = "All Worlds",
             category = "dedunit",
-			featureDead = "llt_heap",
+			featureDead = "hlt_heap",
 			collisionVolumeOffsets    =  "0 25 0",
-			collisionVolumeScales     =  "25 83 25",
+			collisionVolumeScales     =  "25 137 25",
 			collisionvolumetype = "box",
+			crushResistance = 49,
 },
 hlt_heap = {
             description = "very dead heavy laser tower :(",

@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "hunter_heap",
-			collisionvolumeoffsets = "0 -4 0",
+			collisionvolumeoffsets = "0 0 0",
 			collisionvolumescales = "16 13 26",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 hunter_heap = {
             description = "very dead hunter :(",

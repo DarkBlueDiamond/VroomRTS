@@ -62,8 +62,8 @@ buildoptions =
 	[[stormcloud]],
 	},
 	--Hitbox
-collisionVolumeOffsets    =  "0 0 7.5",
-collisionVolumeScales     =  "174 125 174",
+collisionVolumeOffsets    =  "0 0 -5",
+collisionVolumeScales     =  "168 125 172",
 collisionVolumeType       =  "box",
 	YardMap ="ooooooooo occccccco occccccco occccccco occccccco occccccco occccccco occccccco ooooooooo",
 --Weapons and related

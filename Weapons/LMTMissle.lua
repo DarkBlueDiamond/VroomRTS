@@ -41,7 +41,7 @@ avoidFriendly=true,
 
 ----DAMAGE
 damage={
-default=75,
+default=60,
 heavyarmor=1,
 },
 areaOfEffect=12,

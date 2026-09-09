@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "stunburst_heap",
-			collisionvolumeoffsets = "0 -5 0",
-		collisionVolumeScales     =  "17 19 25",
+			collisionvolumeoffsets = "0 0 0",
+		collisionVolumeScales     =  "17 15 25",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 stunburst_heap = {
             description = "very dead stunburst :(",

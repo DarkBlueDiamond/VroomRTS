@@ -65,7 +65,7 @@ buildoptions =
 	},
 	--Hitbox
 collisionVolumeOffsets    =  "0 0 -7.5",
-collisionVolumeScales     =  "120 98 175",
+collisionVolumeScales     =  "124 98 177.5",
 collisionVolumeType       =  "box",
 	YardMap ="oooooooo oooooooo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo yyyyyyyy",
 --Weapons and related

@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "pointer_heap",
-			collisionvolumeoffsets = "0 -5 0",
-			collisionvolumescales = "18 17 32",
+			collisionvolumeoffsets = "0 0 0",
+			collisionVolumeScales = "20 14 34",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 pointer_heap = {
             description = "very dead pointer :(",

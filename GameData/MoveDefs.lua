@@ -6,6 +6,7 @@ local moveDefs 	=	 {
 		footprintZ =	2,
 		maxWaterDepth =	20,
 		maxSlope =	40,
+		crushStrength = 0,
 	},
 	{
 		name =	"Large Vechicle",
@@ -13,13 +14,16 @@ local moveDefs 	=	 {
 		footprintZ =	3,
 		maxWaterDepth =	20,
 		maxSlope =	40,
+		crushStrength = 20,
 	},
 		{
 		name =	"Ultimate Vechicle",
 		footprintX =	5,
 		footprintZ =	5,
+		depthmod = 		0,
 		maxWaterDepth =	200000000,
 		maxSlope =	45,
+		crushStrength = 200,
 	},
 	{
 		name =	"Hover commander",
@@ -27,6 +31,7 @@ local moveDefs 	=	 {
 		footprintZ =	4,
 		maxSlope =	40,
 		speedModClass = 2,
+		crushStrength = 30,
 	},
 	
 	{
@@ -35,12 +40,15 @@ local moveDefs 	=	 {
 		footprintZ =	3,
 		maxSlope =	28,
 		speedModClass = 2,
+		crushStrength = 20,
+		crushStrength = 20,
 	},
 	{	
 		name =	"Small Hover",
 		footprintX =	2,
 		footprintZ =	2,
 		speedModClass = 2,
+		crushStrength = 0,
 	},
 	{	
 		name =	"Small Ship",
@@ -48,6 +56,7 @@ local moveDefs 	=	 {
 		footprintZ =	2,
 		minWaterDepth =	3,
 		speedModClass = 3,
+		crushStrength = 0,
 	},
 	{	
 		name =	"Medium Ship",
@@ -55,6 +64,7 @@ local moveDefs 	=	 {
 		footprintZ =	3,
 		minWaterDepth =	3,
 		speedModClass = 3,
+		crushStrength = 20,
 	},
 	{	
 		name =	"Large Ship",
@@ -62,6 +72,7 @@ local moveDefs 	=	 {
 		footprintZ =	4,
 		minWaterDepth =	5,
 		speedModClass = 3,
+		crushStrength = 50,
 	},
 	{	
 		name =	"Small Sub",
@@ -71,6 +82,7 @@ local moveDefs 	=	 {
 		speedModClass = 3,
 		waterline = 30,
 		Submarine = 1,
+		crushStrength = 0,
 	},
 }
 

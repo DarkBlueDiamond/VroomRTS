@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "cleaver_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionvolumeoffsets = "0 -5 0",
-			collisionVolumeScales =  "31 32 43",
+			collisionvolumeoffsets = "0 0 2",
+			collisionVolumeScales =  "28 20 45",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 cutlass_heap = {
             description = "very dead cutlass :(",

@@ -14,9 +14,10 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "dove_heap",
 			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "11 8 30",
+			collisionVolumeScales     =  "44 7.5 25",
 			collisionVolumeType       =  "box",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 dove_heap = {
             description = "very dead dove :(",

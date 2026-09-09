@@ -4,16 +4,17 @@ local weaponDef = {
 	      weaponType              = [[Cannon]],
 	      --damage
 		  damage = {
-				default = 11.3,
+				default = 17.4,
 				},	      
 		  --physics
 		  areaOfEffect 			  = 164,
-		  weaponVelocity          = 1350,
+		  weaponVelocity          = 2000,
 		  reloadtime              = 0.22,
-		  range                   = 675,
+		  range                   = 400,
 		  accuracy                = 0, --735 --350
 	      tolerance               = 8000,
-		  edgeEffectiveness       = 0.25,
+	      
+		  edgeEffectiveness       = 0.75,
 		  lineOfSight             = true,
  		  avoidfriendly 	= true,
 		  avoidGround 		= true,      

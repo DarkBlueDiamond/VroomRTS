@@ -64,7 +64,7 @@ buildoptions =
 	[[gazer]],
 	},
 	--Hitbox
-collisionVolumeOffsets    =  "0 0 -7.5",
+collisionVolumeOffsets    =  "0 0 -6.5",
 collisionVolumeScales     =  "120 80 175",
 collisionVolumeType       =  "box",
 	YardMap ="oooooooo oooooooo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo yyyyyyyy",

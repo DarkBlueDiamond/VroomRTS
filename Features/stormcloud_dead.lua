@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "stormcloud_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 0",
-			collisionVolumeScales     =  "31 16 44",
+			collisionVolumeOffsets    =  "0 0 -2",
+			collisionVolumeScales     =  "52 15 51",
 			collisionvolumetype = "box",
+			crushResistance = 49,
 },
 stormcloud_heap = {
             description = "very dead stormcloud :(",

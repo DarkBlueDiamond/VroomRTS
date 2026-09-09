@@ -22,6 +22,7 @@ BuildPic = "Radar Tower.png",
     SoundCategory = "Building",
     Upright = 0,
     floater = true,
+    corpse = [[radartower_dead]],
 --Energy and metal related
     BuildCostEnergy = 90,
     BuildCostMetal = 90,
@@ -44,7 +45,7 @@ BuildPic = "Radar Tower.png",
 
 --Hitbox
  collisionVolumeOffsets    =  "0 25 0",
- collisionVolumeScales     =  "25 85 25",
+ collisionVolumeScales     =  "25 115 25",
  collisionVolumeType       =  "box",
 
 --Weapons and related

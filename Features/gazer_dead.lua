@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "gazer_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -5",
-			collisionVolumeScales     =  "31.5 33 54",
+			collisionVolumeOffsets    =  "0 0 -2.5",
+			collisionVolumeScales     =  "30 22.5 50",
 			collisionvolumetype = "box",
+			crushResistance = 49,
 },
 gazer_heap = {
             description = "very dead gazer :(",

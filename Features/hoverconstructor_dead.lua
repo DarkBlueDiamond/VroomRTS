@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "constructor_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 0 -2.5",
-			collisionVolumeScales     =  "28 26 35",
+			collisionVolumeOffsets    =  "0 0 0",
+			collisionVolumeScales     =  "25.75 16 36.5",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 hoverconstructor_heap = {
             description = "very dead hover constructor :(",

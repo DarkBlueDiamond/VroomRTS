@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "tp_heap",
 			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "39 11 35",
-			collisionvolumetype = "box",
+			collisionVolumeScales     =  "46 25 44",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 29,
 },
 tp_heap = {
             description = "very dead torpedo platform :(",

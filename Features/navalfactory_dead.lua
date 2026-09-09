@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "navalfactory_heap",
 			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "124 82 168",
+			collisionVolumeScales     =  "124 96 168",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 navalfactory_heap = {
             description = "very dead naval factory  :(",

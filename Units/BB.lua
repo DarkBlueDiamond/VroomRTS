@@ -46,7 +46,7 @@ explosionGenerators = {
 
 --Hitbox
 collisionVolumeOffsets    =  "0 75 0",
-collisionVolumeScales     =  "77 300 77",
+collisionVolumeScales     =  "77 380 77",
 collisionVolumeType       =  "box",
 YardMap = "ooooooooo ooooooooo ooooooooo ooooooooo ooooooooo ooooooooo ooooooooo ooooooooo ooooooooo",
 --Weapons and related

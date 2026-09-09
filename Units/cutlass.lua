@@ -12,7 +12,7 @@ BuildPic = "Cutlass.png",
     script = "cutlassscript.lua",
     icontype = "hoverheavyraider",
 --Unit limitations and properties
-    Description =  "Heavy Raider with long but fast regen.",
+    Description =  "Heavy Raider with long delayed but fast regen.",
     MaxDamage = 670,
     idleTime = 750,
     idleAutoHeal = 40,

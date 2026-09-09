@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "hawk_heap",
 			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales =  "15 10.5 29",
+			collisionVolumeScales =  "36 9.5 25",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 hawk_heap = {
             description = "very dead hawk :(",

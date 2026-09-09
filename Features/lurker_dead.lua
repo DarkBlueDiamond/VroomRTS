@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "lurker_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -5",
-			collisionVolumeScales     =  "31.5 33 54",
+			collisionVolumeOffsets    =  "0 0 -2.5",
+			collisionVolumeScales     =  "30 16 50",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 lurker_heap = {
             description = "very dead lurker :(",

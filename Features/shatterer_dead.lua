@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "shatterer_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 4 0",
-			collisionVolumeScales     =  "28.5 29 44",
+			collisionVolumeOffsets    =  "0 -1 0",
+			collisionVolumeScales     =  "27 20 36",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 shatterer_heap = {
             description = "very dead shatterer :(",

@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "llt_heap",
 			collisionVolumeOffsets    =  "0 25 0",
-			collisionVolumeScales     =  "25 83 25",
+			collisionVolumeScales     =  "25 98 25",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 llt_heap = {
             description = "very dead light laser tower :(",

@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "solarpanel_heap",
 			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "33 44 33",
-			collisionvolumetype = "box",
+			collisionVolumeScales     =  "51 51 51",
+			collisionvolumetype = "sphere",
+			crushResistance = 29,
 },
 solarpanel_heap = {
             description = "very dead solarpanel :(",

@@ -27,7 +27,7 @@ BuildPic = "Extractor.png",
     BuildCostMetal = 60,
     Buildtime = 60,
 	extractsMetal = 0.001,
-	EnergyUse = 0.6,
+	EnergyUse = 0.5,
 --Size and Abilites
    MaxSlope = 33,
    FootprintX = 3,
@@ -41,8 +41,8 @@ BuildPic = "Extractor.png",
 
 
 --Hitbox
- collisionVolumeOffsets    =  "0 -35 0",
- collisionVolumeScales     =  "30.5 100 30.5",
+ collisionVolumeOffsets    =  "0 -32.5 0",
+ collisionVolumeScales     =  "31.5 106 31.5",
  collisionVolumeType       =  "box",
 	YardMap = "ooooooooo",
 --Weapons and related

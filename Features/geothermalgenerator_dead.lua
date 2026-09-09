@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "geothermalgenerator_heap",
 			collisionVolumeOffsets    =  "0 10 0",
-			collisionVolumeScales     =  "60 68 60",
+			collisionVolumeScales     =  "61 54 61",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 geothermalgenerator_heap = {
             description = "very dead geothermal generator :(",

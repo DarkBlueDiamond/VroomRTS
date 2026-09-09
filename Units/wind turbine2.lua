@@ -1,6 +1,6 @@
 
 
-local unitName  =  "windturbine2"  --placeholder for the wind_ontrol widget
+local unitName  =  "windturbine2"  --placeholder for the wind_control widget
 local unitDef  =  {
 --Internal settings
 BuildPic = "Wind Turbine.png",

@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "panther_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionvolumeoffsets = "0 -5 0",
-		 collisionVolumeScales     =  "32 32 43",
+			collisionvolumeoffsets = "0 0 0",
+		 	collisionVolumeScales =  "29.75 16 43",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 panther_heap = {
             description = "very dead panther :(",

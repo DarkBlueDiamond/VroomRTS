@@ -42,7 +42,7 @@ BuildPic = "HLT.png",
 
 --Hitbox
  collisionVolumeOffsets    =  "0 32.5 0",
- collisionVolumeScales     =  "30 116 30",
+ collisionVolumeScales     =  "30 140 30",
  collisionVolumeType       =  "box",
 YardMap = "oooo oooo oooo oooo",
 --Weapons and related

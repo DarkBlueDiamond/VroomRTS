@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "crane_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 0",
-			collisionVolumeScales     =  "31 16 44",
+			collisionVolumeOffsets    =  "0 0 0",
+			collisionVolumeScales     =  "45 12 54",
 			collisionvolumetype = "box",
+			crushResistance = 49,
 },
 crane_heap = {
             description = "very dead crane :(",

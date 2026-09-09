@@ -24,9 +24,10 @@ BuildPic = "Windturbine.png",
     Upright = 0,
 	corpse = [[windturbine_dead]],
 --Energy and metal related
-    BuildCostEnergy = 55,
-    BuildCostMetal = 55,
-    buildTime = 55,
+    BuildCostEnergy = 45,
+    BuildCostMetal = 45,
+    buildTime = 45,
+    maxWaterDepth = 4,
 	windGenerator = 5,
 	customParams = {
     energymultiplier = 0.1,

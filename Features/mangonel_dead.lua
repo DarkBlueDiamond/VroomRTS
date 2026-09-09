@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "mangonel_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -5",
-			collisionVolumeScales     =  "31.5 35 55",
+			collisionVolumeOffsets    =  "0 0 -2.5",
+			collisionVolumeScales     = "30 15.5 50",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 mangonel_heap = {
             description = "very dead mangonel :(",

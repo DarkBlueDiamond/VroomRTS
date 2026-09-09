@@ -41,7 +41,6 @@ explosionGenerators = {
     MaxWaterDepth = 5,
     MovementClass = "Small Hover",
     TurnRate = 2750,
-
     
 --Abilities
     Builder = 0,

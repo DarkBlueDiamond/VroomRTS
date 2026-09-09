@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "aerialconstructor_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -2 0",
-			collisionVolumeScales     =  "20.5 14 41",
+			collisionVolumeOffsets    =  "0 0 0",
+			collisionVolumeScales     =  "31 14.25 38",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 aerialconstructor_heap = {
             description = "very dead aerial constructor :(",

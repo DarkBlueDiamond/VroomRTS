@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "aat_heap",
 			collisionVolumeOffsets    =  "0 25 0",
-			collisionVolumeScales     =  "25 88 25",
+			collisionVolumeScales     =  "25 62 25",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 aat_heap = {
             description = "very dead anti air tower :(",

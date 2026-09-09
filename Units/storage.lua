@@ -43,7 +43,7 @@ BuildPic = "Storage.png",
 
 --Hitbox
  collisionVolumeOffsets    =  "0 15 0",
- collisionVolumeScales     =  "25 42 25",
+ collisionVolumeScales     =  "25 39 25",
  collisionVolumeType       =  "box",
 --    collisionVolumeType       =  "box",
 YardMap = "ooooooooo",

@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "groundfactory_heap",
 			collisionVolumeOffsets    =  "0 0 -7.5",
-			collisionVolumeScales     =  "119 99 174",
+			collisionVolumeScales     =  "129 94 174.5",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 groundfactory_heap = {
             description = "very dead ground factory  :(",

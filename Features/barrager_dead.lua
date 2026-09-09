@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "barrager_heap",
 			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales  =  "49 40 88",
-			collisionvolumetype = "box",
+			collisionVolumeScales  = "53 50 139",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 60,
 },
 barrager_heap = {
             description = "very dead barrager :(",

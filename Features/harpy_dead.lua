@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "harpy_heap",
-			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales     =  "17 14 40",
+			collisionvolumeoffsets = "0 0 -3",
+			collisionVolumeScales = "30 13.5 34",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 harpy_heap = {
             description = "very dead harpy :(",

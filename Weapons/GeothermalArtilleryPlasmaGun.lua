@@ -13,6 +13,7 @@ local weaponDef = {
 		  range                   = 1750,
 		  accuracy                = 500,
 	      tolerance               = 8000,
+	      sprayAngle 			  = 1000,
 		  lineOfSight             = true,
  		  avoidfriendly 	= true,
 		  avoidGround 		= true, 

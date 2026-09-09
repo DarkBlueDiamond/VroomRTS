@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "bb_heap",
 			collisionVolumeOffsets    =  "0 25 0",
-			collisionVolumeScales     =  "80 292 80",
+			collisionVolumeScales     =  "80 392 80",
 			collisionvolumetype = "box",
+			crushResistance = 99999,
 },
 bb_heap = {
             description = "very dead Big Bertha D:",

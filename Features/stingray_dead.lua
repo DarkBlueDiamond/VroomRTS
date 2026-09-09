@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "stingray_heap",
 			collisionvolumeoffsets = "0  0",
-			collisionvolumescales = "20 18 40",
+			collisionvolumescales = "15.5 15.5 46",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 stingray_heap = {
             description = "very dead sting ray :(",

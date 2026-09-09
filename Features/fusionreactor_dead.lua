@@ -16,6 +16,7 @@ return lowerkeys({
 			collisionVolumeOffsets    =  "0 10 0",
 			collisionVolumeScales     =  "65 101 102",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 fusionreactor_heap = {
             description = "very dead fusion reactor :(",

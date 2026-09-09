@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "navalconstructor_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "41 26 66",
-			collisionvolumetype = "box",
+			collisionVolumeOffset = "0 0 0",
+			collisionVolumeScales = "31 28 63",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 29,
 },
 navalconstructor_heap = {
             description = "very dead naval constructor :(",

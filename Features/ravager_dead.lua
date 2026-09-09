@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "ravager_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -5",
-			collisionVolumeScales     =  "31 32 54",
+			collisionVolumeOffsets    =  "0 0 -2.5",
+			collisionVolumeScales     =  "30 15 50",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 ravager_heap = {
             description = "very dead ravager :(",

@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "clam_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -5",
-			collisionVolumeScales     =  "31.5 33 54",
+			collisionVolumeOffsets    =  "0 -1 0",
+			collisionVolumeScales     =  "27 19.5 36",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 clam_heap = {
             description = "very dead clam :(",

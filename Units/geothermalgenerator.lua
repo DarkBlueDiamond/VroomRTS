@@ -40,8 +40,8 @@ BuildPic = "Geothermal Generator.png",
 
 
 --Hitbox
-collisionVolumeOffsets    =  "0 10 0",
-collisionVolumeScales     =  "60 70 60",
+collisionVolumeOffsets    =  "0 10 0.5",
+collisionVolumeScales     =  "61 64 61",
 collisionVolumeType       =  "box",
 	YardMap = "oooooo oggggo oggggo oggggo oggggo oooooo",
 --Weapons and related

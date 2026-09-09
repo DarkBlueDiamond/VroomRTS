@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "vanguard_heap",
 			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales =  "55 36 82",
-			collisionvolumetype = "box",
+			collisionVolumeScales =  "73 53.5 148",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 60,
 },
 vanguard_heap = {
             description = "very dead vanguard :(",

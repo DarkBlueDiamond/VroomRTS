@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "commander_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionvolumeoffsets = "0 -5 0",
-			collisionVolumeScales =  "54 44 60",
+			collisionvolumeoffsets = "0 0 0",
+			collisionVolumeScales =  "46 26.5 60.5",
 			collisionvolumetype = "box",
+			crushResistance = 59,
 },
 commander_heap = {
             description = "very dead commander :(",

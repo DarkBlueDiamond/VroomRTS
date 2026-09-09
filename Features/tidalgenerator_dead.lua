@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "tidalgenerator_heap",
-			collisionVolumeOffsets    =  "0 -3 0",
-			collisionVolumeScales     =  "54 30 42",
+			collisionVolumeOffsets    =  "0 0 0",
+			collisionVolumeScales     =  "47.5 22 43",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 tidalgenerator_heap = {
             description = "very dead tidal generator :(",

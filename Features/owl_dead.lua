@@ -2,7 +2,7 @@ return lowerkeys({
   owl_dead = {
             description = "dead owl :(",
             damage = 360,
-            object = "dead/OwlDED.s3o", --"HunterT.s3o"
+            object = "dead/OwlDED.s3o",
             footprintz = 2,
             footprintx = 2,
             smokeTime = 400,
@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "owl_heap",
-			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales  =  "24 12 34",
+			collisionvolumeoffsets = "0 0 2",
+			collisionVolumeScales  =  "36 12 34",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 owl_heap = {
             description = "very dead owl :(",

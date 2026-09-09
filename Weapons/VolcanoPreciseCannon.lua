@@ -4,7 +4,7 @@ local weaponDef = {
 	      weaponType              = [[Cannon]],
 	      --damage
 		  damage = {
-				default = 3000,
+				default = 7000,
 				HeavyArmor = 1,
 				},	      
 		  --physics

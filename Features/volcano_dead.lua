@@ -16,6 +16,7 @@ return lowerkeys({
 			collisionVolumeOffsets    =  "0 25 0",
 			collisionVolumeScales     =  "140 276 140",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 volcano_heap = {
             description = "very dead Volcano :(",

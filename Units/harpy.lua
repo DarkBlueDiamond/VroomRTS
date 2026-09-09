@@ -13,7 +13,7 @@ BuildPic = "Harpy.png",
 	icontype = "airraider",
 --Unit limitations and properties
     Description = "Raider/support gunship.",
-    MaxDamage = 575,
+    MaxDamage = 525,
     idleTime = 300,
     idleAutoHeal = 5,
     RadarDistance = 0,
@@ -54,7 +54,7 @@ BuildPic = "Harpy.png",
 canFly = 1,
 hoverAttack = 1,
 cruiseAlt = 200,
-
+bankingAllowed = 0,
 
 --Hitbox
 collisionVolumeOffsets    =  "0 0 -1",

@@ -40,8 +40,8 @@ BuildPic = "Tidal Generator.png",
 	
 
 --Hitbox
-collisionVolumeOffsets    =  "0 0 0",
-collisionVolumeScales     =  "50 30 43",
+collisionVolumeOffsets    =  "-2 0 0",
+collisionVolumeScales     =  "47.5 24 43",
 collisionVolumeType       =  "box",
 YardMap = "ooooooooo",
 --Weapons and related

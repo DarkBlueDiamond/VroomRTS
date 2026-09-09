@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "geothermalplasmacannon_heap",
 			collisionVolumeOffsets    =  "0 10 0",
-			collisionVolumeScales     =  "60 56 60",
+			collisionVolumeScales     =  "60 98 60",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 geothermalplasmacannon_heap = {
             description = "very dead geothermal plasma cannon D:",

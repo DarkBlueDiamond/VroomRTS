@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "airfactory_heap",
-			collisionVolumeOffsets    =  "0 -.25 7.5",
-		    collisionVolumeScales     =  "175 122 175",
+			collisionVolumeOffsets    =  "0 -0.25 -5",
+		    collisionVolumeScales     =  "168 118 172",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 airfactory_heap = {
             description = "very dead air factory  :(",

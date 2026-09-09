@@ -23,6 +23,7 @@ BuildPic = "Torpedo Platform.png",
     Upright = 0,
     floater = true,
 	minWaterDepth = 15,
+	corpse = [[tp_dead]],
 --Energy and metal related
     BuildCostEnergy = 185,
     BuildCostMetal = 185,
@@ -43,8 +44,8 @@ activateWhenBuilt = 1,
 
 --Hitbox
  collisionVolumeOffsets    =  "0 0 0",
- collisionVolumeScales     =  "36 18 36",
- collisionVolumeType       =  "box",
+ collisionVolumeScales     =  "45 27 45",
+ collisionVolumeType       =  "ellipsoid",
 YardMap = "ooooooooo",
 --Weapons and related
   	explodeAs = [[MediumBuildingExplosion]],

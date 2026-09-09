@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "skeeter_heap",
-			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales =  "18 13 28",
+			collisionvolumeoffsets = "0 1.5 0.5",
+			collisionVolumeScales =  "19 12 24",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 skeeter_heap = {
             description = "very dead skeeter :(",

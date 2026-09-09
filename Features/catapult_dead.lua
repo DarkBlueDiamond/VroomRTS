@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "catapult_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     =  "41 26 66",
-			collisionvolumetype = "box",
+			collisionVolumeOffsets =  "0 0 0",
+			collisionVolumeScales  =  "57 46 104",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 49,
 },
 catapult_heap = {
             description = "very dead catapult :(",

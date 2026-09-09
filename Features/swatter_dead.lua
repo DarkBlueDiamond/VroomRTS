@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "flow_heap",
-			collisionvolumeoffsets = "0 0 0",
-			collisionVolumeScales =  "22 17 35",
+			collisionvolumeoffsets = "0 2.5 -2",
+			collisionVolumeScales =  "24 17.5 35",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
  swatter_heap = {
             description = "very dead  swatter :(",

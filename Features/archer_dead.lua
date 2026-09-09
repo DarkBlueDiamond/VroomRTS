@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "archer_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 0 0",
-			collisionVolumeScales     = "46 28 71",
-			collisionvolumetype = "box",
+			collisionVolumeOffsets =  "0 0 0",
+			collisionVolumeScales = "50 43 96",
+			collisionvolumetype = "ellipsoid",
+			crushResistance = 49,
 },
 archer_heap = {
             description = "very dead archer :(",

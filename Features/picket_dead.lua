@@ -13,9 +13,10 @@ return lowerkeys({
             hitdensity = 100,
             world = "All Worlds",
             category = "dedunit",
-			collisionvolumeoffsets = "0 -5 0",
-			collisionvolumescales = "18 17 32",
+			collisionvolumeoffsets = "0 0 0",
+			collisionVolumeScales = "19.6 12 34",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 picket_heap = {
             description = "very dead picket :(",

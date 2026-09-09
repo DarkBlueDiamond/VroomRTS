@@ -44,8 +44,8 @@ BuildPic = "Solar Pannel.png",
 
 --Hitbox
 collisionVolumeOffsets    =  "0 0 0",
-collisionVolumeScales     =  "33 45 33",
-collisionVolumeType       =  "box",
+collisionVolumeScales     =  "52 52 52",
+collisionVolumeType       =  "sphere",
 YardMap = "oooo oooo oooo oooo",
 --Weapons and related
   explodeAs = [[MediumBuildingExplosion]],

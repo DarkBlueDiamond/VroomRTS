@@ -63,8 +63,8 @@ buildoptions =
 	[[barrager]],
 	},
 	--Hitbox
-collisionVolumeOffsets    =  "0 0 ",
-collisionVolumeScales     =  "120 90 170",
+collisionVolumeOffsets    =  "0 0 0",
+collisionVolumeScales     =  "128 100 170",
 collisionVolumeType       =  "box",
 	YardMap ="oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo oyyyyyyo yyyyyyyy",
 --Weapons and related

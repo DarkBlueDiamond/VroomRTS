@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "constructor_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionVolumeOffsets    =  "0 -4 -2",
-			collisionVolumeScales     =  "29 27 34",
+			collisionVolumeOffsets =  "0 0 -1.5",
+			collisionVolumeScales  = "26 15.5 34.5",
 			collisionvolumetype = "box",
+			crushResistance = 19,
 },
 constructor_heap = {
             description = "very dead constructor :(",

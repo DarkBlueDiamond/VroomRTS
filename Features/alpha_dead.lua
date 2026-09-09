@@ -13,9 +13,10 @@ return lowerkeys({
 			featureDead  = "alpha_heap",
             world = "All Worlds",
             category = "dedunit",
-			collisionvolumeoffsets = "0 -5 0",
-			collisionVolumeScales     =  "57 74 90",
+			collisionvolumeoffsets = "2 20 4",
+			collisionVolumeScales = "56 42 75",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 alpha_heap = {
             description = "very dead alpha :(",

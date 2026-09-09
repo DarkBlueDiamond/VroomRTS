@@ -60,7 +60,7 @@ terraformSpeed = 9001,
 
 --Hitbox
 collisionVolumeOffsets    =  "0 0 0",
-collisionVolumeScales     =  "31 48 31",
+collisionVolumeScales     =  "31.5 54 31.5",
 collisionVolumeType       =  "box",
 
    

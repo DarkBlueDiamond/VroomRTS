@@ -14,8 +14,9 @@ return lowerkeys({
             category = "dedunit",
 			featureDead = "storage_heap",
 			collisionVolumeOffsets    =  "0 15 0",
-			collisionVolumeScales     =  "26 40 26",
+			collisionVolumeScales     =  "26 38 26",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 storage_heap = {
             description = "very dead storage :)",

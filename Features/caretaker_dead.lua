@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "caretaker_heap",
-			collisionVolumeOffsets    =  "0 25 0",
-			collisionVolumeScales     =  "25 83 25",
+			collisionVolumeOffsets    =  "0 0 0",
+			collisionVolumeScales     =  "31.5 49 31.5",
 			collisionvolumetype = "box",
+			crushResistance = 29,
 },
 caretaker_heap = {
             description = "very dead caretaker :(",

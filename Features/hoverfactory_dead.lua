@@ -13,9 +13,10 @@ return lowerkeys({
             world = "All Worlds",
             category = "dedunit",
 			featureDead = "hoverfactory_heap",
-			collisionVolumeOffsets    =  "0 0 -7.5",
-			collisionVolumeScales     =  "119 79 174",
+			collisionVolumeOffsets    =  "0 0 -6.5",
+			collisionVolumeScales     =  "128 74 174",
 			collisionvolumetype = "box",
+			crushResistance = 9999,
 },
 hoverfactory_heap = {
             description = "very dead hover factory  :(",
