@@ -86,7 +86,7 @@ local Sounds = {
 		Shotgun = {			
 			file = "Sounds/Weapons/lightshotgun.wav",
 			preload, -- put in memory!
-			gain = 0.65, --- for uber-loudness
+			gain = 0.4, --- for uber-loudness
 			pitch = 1, --- bass-test
 			priority = 15, --- very high
 			maxconcurrent = 50, ---only once

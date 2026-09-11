@@ -15,6 +15,8 @@ local Laser = 1
 local LaserNumber = 2
 
 local SIG_AIM = 1
+local SIG_AIM_2 = 2
+
 
 local function RestoreAfterDelay()
 Sleep(2000)
@@ -102,8 +104,8 @@ return Flare2
 end
 
 function script.AimWeapon2( heading, pitch )
-		Signal(SIG_AIM)
-    SetSignalMask(SIG_AIM)
+		Signal(SIG_AIM_2)
+    SetSignalMask(SIG_AIM_2)
     --aiming animation: instantly turn the gun towards the enemy
     Turn(TurretHolder1, y_axis, heading, aimSpeed)
 	Turn(TurretHolder2, y_axis, heading, aimSpeed)

@@ -26,7 +26,7 @@ local windDefs = {
   [ UnitDefNames['windturbine'].id ] = true,
 }
 
-local tllDefs = UnitDefNames['windturbine2'].id
+local tllDefs = UnitDefNames[''].id
 local windmills = {}
 local GAMESPEED = 30
 

@@ -75,6 +75,7 @@ weapons = {
 	   --onlyTargetCategory = [[tank]],
         mainDir = "0 0 1",
 		maxAngleDif = 70,
+		slaveTo = 1,
 	},
 },
 

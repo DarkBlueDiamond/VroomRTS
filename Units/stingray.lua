@@ -69,6 +69,7 @@ weapons = {
 	},
 [2]={name  = "StingRayFastLightingStun",
 	   onlyTargetCategory = [[TANK]],
+	   slaveTo = 1,
 	},
 },
 

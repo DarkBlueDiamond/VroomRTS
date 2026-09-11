@@ -65,15 +65,16 @@ BuildPic = "Shatterer.png",
 
 
 weapons = {
-[1]={name  = "ShattererLightningGun", --ShattererLightningGun
+[1]={name  = "ShattererLightningGun",
 	   onlyTargetCategory = [[Tank]],
 	  mainDir = "0 0 1",
 	maxAngleDif = 90,
 	},
-[2]={name  = "ShattererLightningStun", --ShattererLightningStun
+[2]={name  = "ShattererLightningStun",
 	   onlyTargetCategory = [[Tank]],
 	  mainDir = "0 0 1",
 	maxAngleDif = 90,
+	slaveTo = 1,
 	},
 },
 

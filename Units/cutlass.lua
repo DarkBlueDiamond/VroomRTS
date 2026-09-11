@@ -71,10 +71,9 @@ collisionVolumeType       =  "box",
 
 weapons = {
 [1]={name  = "CutlassDualLaser",
-       turret = true
 	},
 [2]={name  = "CutlassDualLaser",
-       turret = true
+       slaveTo = 1,
 	},
 },
 

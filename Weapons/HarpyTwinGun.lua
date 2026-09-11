@@ -10,7 +10,7 @@ local weaponDef = {
 		  areaOfEffect			  = 10,
 		  weaponVelocity          = 600,
 		  reloadtime              = 3.33,
-		  range                   = 475,
+		  range                   = 400,
 			burst = 3,
 			burstRate = 0.15,
 			sprayAngle = 800,
@@ -21,6 +21,7 @@ local weaponDef = {
 	      turret                  = true,
 		  avoidFeature			= false,
 		  craterMult              = 0,      
+		  heightBoostFactor = 0,
 		  --apperance
 		  rgbColor                = [[0.8 0.8 0.4]],		  	      
           size                    = 1.5,

@@ -66,12 +66,11 @@ BuildPic = "Panther.png",
 
 
 weapons = {
-[1]={name  = "PantherLightningGun", --PantherLightningGun
-       turret = true
+[1]={name  = "PantherLightningGun",
 	},
 	
-[2]={name  = "PantherLightningGunStun",  --PantherLightningGunStun
-       turret = true
+[2]={name  = "PantherLightningGunStun",
+       slaveTo = 1,
 	},
 },
 }

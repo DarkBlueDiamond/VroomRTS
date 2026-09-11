@@ -61,6 +61,7 @@ onlyTargetCategory = [[Tank]],
 	},
 [2]={name  = "VolcanoScatterCannon",
 onlyTargetCategory = [[Tank]],
+slaveTo = 1,
 	},
 },
     

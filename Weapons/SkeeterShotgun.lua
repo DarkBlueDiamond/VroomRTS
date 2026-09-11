@@ -21,7 +21,7 @@ local weaponDef = {
 		  craterMult              = 0,
 		  burstRate               = 0,
 		  projectiles 			  = 13,
-		  soundStart = [[Weapons/shotgun]],
+		  soundStart = "Shotgun",
 		  avoidFeature			= false,
 		  soundStartVolume = 3,
 		  --apperance

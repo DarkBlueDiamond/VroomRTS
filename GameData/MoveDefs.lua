@@ -38,7 +38,7 @@ local moveDefs 	=	 {
 		name =  "Large Hover",
 		footprintX =	3,
 		footprintZ =	3,
-		maxSlope =	28,
+		maxSlope =	20,
 		speedModClass = 2,
 		crushStrength = 20,
 		crushStrength = 20,
@@ -48,6 +48,7 @@ local moveDefs 	=	 {
 		footprintX =	2,
 		footprintZ =	2,
 		speedModClass = 2,
+		maxSlope =	20,
 		crushStrength = 0,
 	},
 	{	
