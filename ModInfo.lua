@@ -4,7 +4,7 @@ local modinfo = {
 	game = "VroomRTS",
 	shortgame = "VMRTS",
 	description = "A nice little game about cars killing each other",
-	version = "v0.1.9.3.1",
+	version = "v0.1.9.3.2",
 	modtype = "1",
 }
 
